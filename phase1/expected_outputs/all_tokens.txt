@@ -1,0 +1,192 @@
+Lexeme: class, Token: CLASS
+Lexeme: Keywords, Token: IDENTIFIER
+Lexeme: {, Token: LCUR
+Lexeme: public, Token: PUBLIC
+Lexeme: static, Token: STATIC
+Lexeme: void, Token: VOID
+Lexeme: main, Token: MAIN
+Lexeme: (, Token: LPAR
+Lexeme: ), Token: RPAR
+Lexeme: {, Token: LCUR
+Lexeme: int, Token: INT
+Lexeme: age, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: 10, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: float, Token: FLOAT
+Lexeme: grade, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: 25.5, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: boolean, Token: BOOLEAN
+Lexeme: active, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: true, Token: BOOLEAN
+Lexeme: ;, Token: SEMICOLON
+Lexeme: boolean, Token: BOOLEAN
+Lexeme: finished, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: false, Token: BOOLEAN
+Lexeme: ;, Token: SEMICOLON
+Lexeme: char, Token: CHAR
+Lexeme: letter, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: 'A', Token: STRING
+Lexeme: ;, Token: SEMICOLON
+Lexeme: String, Token: STRING_TYPE
+Lexeme: name, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: "Ali", Token: STRING
+Lexeme: ;, Token: SEMICOLON
+Lexeme: int, Token: INT
+Lexeme: _count, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: 0, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: int, Token: INT
+Lexeme: total_marks, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: age, Token: IDENTIFIER
+Lexeme: +, Token: MATHOP
+Lexeme: 5, Token: NUMBER
+Lexeme: -, Token: MATHOP
+Lexeme: 2, Token: NUMBER
+Lexeme: *, Token: MATHOP
+Lexeme: 3, Token: NUMBER
+Lexeme: /, Token: MATHOP
+Lexeme: 1, Token: NUMBER
+Lexeme: %, Token: MATHOP
+Lexeme: 2, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: int, Token: INT
+Lexeme: x1, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: 1, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: if, Token: IF
+Lexeme: (, Token: LPAR
+Lexeme: grade, Token: IDENTIFIER
+Lexeme: >=, Token: LOGOP
+Lexeme: 50, Token: NUMBER
+Lexeme: ), Token: RPAR
+Lexeme: {, Token: LCUR
+Lexeme: age, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: age, Token: IDENTIFIER
+Lexeme: +, Token: MATHOP
+Lexeme: 1, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: }, Token: RCUR
+Lexeme: else, Token: ELSE
+Lexeme: {, Token: LCUR
+Lexeme: age, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: age, Token: IDENTIFIER
+Lexeme: -, Token: MATHOP
+Lexeme: 1, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: }, Token: RCUR
+Lexeme: while, Token: WHILE
+Lexeme: (, Token: LPAR
+Lexeme: age, Token: IDENTIFIER
+Lexeme: <=, Token: LOGOP
+Lexeme: 20, Token: NUMBER
+Lexeme: ), Token: RPAR
+Lexeme: {, Token: LCUR
+Lexeme: age, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: age, Token: IDENTIFIER
+Lexeme: +, Token: MATHOP
+Lexeme: 1, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: }, Token: RCUR
+Lexeme: for, Token: FOR
+Lexeme: (, Token: LPAR
+Lexeme: age, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: 0, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: age, Token: IDENTIFIER
+Lexeme: <, Token: LOGOP
+Lexeme: 5, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: age, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: age, Token: IDENTIFIER
+Lexeme: +, Token: MATHOP
+Lexeme: 1, Token: NUMBER
+Lexeme: ), Token: RPAR
+Lexeme: {, Token: LCUR
+Lexeme: }, Token: RCUR
+Lexeme: if, Token: IF
+Lexeme: (, Token: LPAR
+Lexeme: age, Token: IDENTIFIER
+Lexeme: >, Token: LOGOP
+Lexeme: 0, Token: NUMBER
+Lexeme: ), Token: RPAR
+Lexeme: {, Token: LCUR
+Lexeme: }, Token: RCUR
+Lexeme: if, Token: IF
+Lexeme: (, Token: LPAR
+Lexeme: age, Token: IDENTIFIER
+Lexeme: ==, Token: LOGOP
+Lexeme: 1, Token: NUMBER
+Lexeme: ), Token: RPAR
+Lexeme: {, Token: LCUR
+Lexeme: }, Token: RCUR
+Lexeme: if, Token: IF
+Lexeme: (, Token: LPAR
+Lexeme: age, Token: IDENTIFIER
+Lexeme: !=, Token: LOGOP
+Lexeme: 2, Token: NUMBER
+Lexeme: ), Token: RPAR
+Lexeme: {, Token: LCUR
+Lexeme: }, Token: RCUR
+Lexeme: int, Token: INT
+Lexeme: values, Token: IDENTIFIER
+Lexeme: [, Token: LSQU
+Lexeme: ], Token: RSQU
+Lexeme: =, Token: ASSIGN
+Lexeme: {, Token: LCUR
+Lexeme: 1, Token: NUMBER
+Lexeme: ,, Token: COMMA
+Lexeme: 2, Token: NUMBER
+Lexeme: }, Token: RCUR
+Lexeme: ;, Token: SEMICOLON
+Lexeme: Student, Token: IDENTIFIER
+Lexeme: ., Token: DOT
+Lexeme: main, Token: MAIN
+Lexeme: (, Token: LPAR
+Lexeme: ), Token: RPAR
+Lexeme: ;, Token: SEMICOLON
+Lexeme: Class, Token: IDENTIFIER
+Lexeme: className, Token: IDENTIFIER
+Lexeme: string, Token: IDENTIFIER
+Lexeme: StringName, Token: IDENTIFIER
+Lexeme: TRUE, Token: IDENTIFIER
+Lexeme: falseValue, Token: IDENTIFIER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: return, Token: RETURN
+Lexeme: ;, Token: SEMICOLON
+Lexeme: }, Token: RCUR
+Lexeme: }, Token: RCUR
+
+Symbol Table:
+Lexeme: Keywords, Token: IDENTIFIER, First line: 1, First column: 7
+Lexeme: age, Token: IDENTIFIER, First line: 3, First column: 13
+Lexeme: grade, Token: IDENTIFIER, First line: 4, First column: 15
+Lexeme: active, Token: IDENTIFIER, First line: 5, First column: 17
+Lexeme: finished, Token: IDENTIFIER, First line: 6, First column: 17
+Lexeme: letter, Token: IDENTIFIER, First line: 7, First column: 14
+Lexeme: name, Token: IDENTIFIER, First line: 8, First column: 16
+Lexeme: _count, Token: IDENTIFIER, First line: 9, First column: 13
+Lexeme: total_marks, Token: IDENTIFIER, First line: 10, First column: 13
+Lexeme: x1, Token: IDENTIFIER, First line: 11, First column: 13
+Lexeme: values, Token: IDENTIFIER, First line: 19, First column: 13
+Lexeme: Student, Token: IDENTIFIER, First line: 20, First column: 9
+Lexeme: Class, Token: IDENTIFIER, First line: 21, First column: 9
+Lexeme: className, Token: IDENTIFIER, First line: 21, First column: 15
+Lexeme: string, Token: IDENTIFIER, First line: 21, First column: 25
+Lexeme: StringName, Token: IDENTIFIER, First line: 21, First column: 32
+Lexeme: TRUE, Token: IDENTIFIER, First line: 21, First column: 43
+Lexeme: falseValue, Token: IDENTIFIER, First line: 21, First column: 48

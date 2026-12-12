@@ -1,0 +1,6 @@
+Syntax Error: Expected ';' at line 4, column 9, but found 'if'.
+Syntax Error: Expected a condition at line 4, column 13, but found ')'.
+Syntax Error: Expected an expression at line 5, column 25, but found ';'.
+Syntax Error: Expected ')' at line 7, column 24, but found '{'.
+Syntax Error: Expected a variable before '=' at line 10, column 9, but found '5'.
+Syntax Error: Expected '=' at line 11, column 13, but found '7'.

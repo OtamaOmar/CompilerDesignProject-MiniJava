@@ -1,0 +1,28 @@
+Syntax Analysis Successful.
+Semantic Error: Field 'stock' is already declared in this scope at line 3, column 9. First declared at line 2.
+Semantic Error: Method 'rate(int, float)' is already declared in this scope at line 24, column 18. First declared at line 19.
+Semantic Error: Missing entry point at line 1, column 1. No class declares 'public static void main'.
+Semantic Error: Type mismatch at line 2, column 17. Field 'stock' is declared as int, but a String value was provided.
+Semantic Error: Missing return in method 'price' at line 5, column 16. A method declared as int must return a value on every path.
+Semantic Error: Unexpected return value at line 12, column 16. Method 'log' is void and must not return a value.
+Semantic Error: Missing return value at line 16, column 9. Method 'count' must return int.
+Semantic Error: Variable 'x' is already declared in this scope at line 20, column 13. First declared at line 19.
+Semantic Error: Type mismatch at line 29, column 19. Variable 'age' is declared as int, but a String value was provided.
+Semantic Error: Type mismatch at line 31, column 21. Variable 'whole' is declared as int, but a float value was provided.
+Semantic Error: Invalid operands for '+' at line 32, column 26. Expected int or float operands, but found int and boolean.
+Semantic Error: Invalid operands for '-' at line 33, column 27. Expected int or float operands, but found String and int.
+Semantic Error: Type mismatch at line 34, column 15. Variable 'age' is declared as int, but a float value was provided.
+Semantic Error: Invalid condition in 'if' statement at line 35, column 13. Expected boolean, but found int.
+Semantic Error: Invalid condition in 'while' statement at line 36, column 16. Expected boolean, but found String.
+Semantic Error: Invalid condition in 'for' statement at line 37, column 25. Expected boolean, but found int.
+Semantic Error: Undeclared variable 'i' at line 38, column 17.
+Semantic Error: Undeclared variable 'total' at line 39, column 9.
+Semantic Error: Variable 'age' is already declared in this scope at line 40, column 13. First declared at line 29.
+Semantic Error: Argument type mismatch in call to 'log' at line 41, column 13. Parameter 1 expects String, but an int value was provided.
+Semantic Error: Wrong number of arguments for 'log' at line 42, column 9. Expected 1, but found 2.
+Semantic Error: Undeclared method 'missing' at line 43, column 9.
+Semantic Error: Undeclared class 'Nowhere' at line 44, column 9.
+Semantic Error: Cannot index 'age' at line 45, column 9. Indexing needs an array, but it is int.
+Semantic Error: Invalid array index at line 47, column 13. Expected int, but found float.
+Semantic Error: Invalid operands for '<' at line 48, column 25. Cannot compare int with String.
+Semantic Error: Type mismatch at line 50, column 13. Variable 'c' is declared as char, but a String value was provided.

@@ -1,0 +1,367 @@
+Syntax Analysis Successful.
+Semantic Analysis Successful. Program is valid.
+
+Symbol Table:
+Scope: global (global, enclosing: -)
+  Name          Kind       Type      Line  Col  Details
+  Calculator    class      class     1     7
+  Helper        class      class     39    7
+Scope: Calculator (class, enclosing: global)
+  Name          Kind       Type      Line  Col  Details
+  total         field      int       2     9
+  rate          field      float     3     11
+  main          method     void      5     24   params: (), returns: void, modifiers: public static
+  add           method     int       26    16   params: (int, int), returns: int, modifiers: static
+  scale         method     float     30    18   params: (float), returns: float, modifiers: static
+Scope: Helper (class, enclosing: global)
+  Name          Kind       Type      Line  Col  Details
+  show          method     void      40    17   params: (String), returns: void, modifiers: static
+Scope: Calculator.main (method, enclosing: Calculator)
+  Name          Kind       Type      Line  Col  Details
+  a             variable   int       6     13
+  b             variable   float     7     15
+  grade         variable   char      8     14
+  done          variable   boolean   9     17
+  label         variable   String    10    16
+  values        variable   int[]     11    15
+  i             variable   int       22    13
+Scope: Calculator.main.block#1 (block, enclosing: Calculator.main)
+  (no entries)
+Scope: Calculator.main.for#2 (block, enclosing: Calculator.main)
+  Name          Kind       Type      Line  Col  Details
+  i             variable   int       17    18
+Scope: Calculator.main.for#2.block#3 (block, enclosing: Calculator.main.for#2)
+  Name          Kind       Type      Line  Col  Details
+  total         variable   int       18    17
+Scope: Calculator.main.block#4 (block, enclosing: Calculator.main)
+  Name          Kind       Type      Line  Col  Details
+  i             variable   int       21    15
+Scope: Calculator.add (method, enclosing: Calculator)
+  Name          Kind       Type      Line  Col  Details
+  x             parameter  int       26    24
+  y             parameter  int       26    31
+Scope: Calculator.scale (method, enclosing: Calculator)
+  Name          Kind       Type      Line  Col  Details
+  v             parameter  float     30    30
+Scope: Calculator.scale.block#5 (block, enclosing: Calculator.scale)
+  (no entries)
+Scope: Calculator.scale.block#6 (block, enclosing: Calculator.scale)
+  (no entries)
+Scope: Helper.show (method, enclosing: Helper)
+  Name          Kind       Type      Line  Col  Details
+  text          parameter  String    40    29
+
+Annotated Parse Tree:
+Program
+  ClassDecl
+    CLASS 'class' (line 1, col 1)
+    IDENTIFIER 'Calculator' (line 1, col 7)  [type: class, ref: class Calculator @ global, line 1]
+    LCUR '{' (line 1, col 18)
+    MemberList
+      FieldDecl
+        Modifiers
+        Type
+          INT 'int' (line 2, col 5)
+        IDENTIFIER 'total' (line 2, col 9)  [type: int, ref: field total @ Calculator, line 2]
+        ASSIGN '=' (line 2, col 15)
+        NUMBER '0' (line 2, col 17)  [type: int]
+        SEMICOLON ';' (line 2, col 18)
+      FieldDecl
+        Modifiers
+        Type
+          FLOAT 'float' (line 3, col 5)
+        IDENTIFIER 'rate' (line 3, col 11)  [type: float, ref: field rate @ Calculator, line 3]
+        ASSIGN '=' (line 3, col 16)
+        NUMBER '2' (line 3, col 18)  [type: int]
+        SEMICOLON ';' (line 3, col 19)
+      MethodDecl  [ref: method main() @ Calculator, line 5]
+        Modifiers
+          PUBLIC 'public' (line 5, col 5)
+          STATIC 'static' (line 5, col 12)
+        ReturnType
+          VOID 'void' (line 5, col 19)
+        MethodName
+          MAIN 'main' (line 5, col 24)  [type: void, ref: method main() @ Calculator, line 5]
+        LPAR '(' (line 5, col 28)
+        ParamList
+        RPAR ')' (line 5, col 29)
+        Block
+          LCUR '{' (line 5, col 31)
+          StmtList
+            VarDecl
+              Type
+                INT 'int' (line 6, col 9)
+              IDENTIFIER 'a' (line 6, col 13)  [type: int, ref: variable a @ Calculator.main, line 6]
+              ASSIGN '=' (line 6, col 15)
+              NUMBER '5' (line 6, col 17)  [type: int]
+              SEMICOLON ';' (line 6, col 18)
+            VarDecl
+              Type
+                FLOAT 'float' (line 7, col 9)
+              IDENTIFIER 'b' (line 7, col 15)  [type: float, ref: variable b @ Calculator.main, line 7]
+              ASSIGN '=' (line 7, col 17)
+              MultiplicativeExpr  [type: int]
+                IDENTIFIER 'a' (line 7, col 19)  [type: int, ref: variable a @ Calculator.main, line 6]
+                MATHOP '*' (line 7, col 21)
+                NUMBER '2' (line 7, col 23)  [type: int]
+              SEMICOLON ';' (line 7, col 24)
+            VarDecl
+              Type
+                CHAR 'char' (line 8, col 9)
+              IDENTIFIER 'grade' (line 8, col 14)  [type: char, ref: variable grade @ Calculator.main, line 8]
+              ASSIGN '=' (line 8, col 20)
+              STRING ''A'' (line 8, col 22)  [type: char]
+              SEMICOLON ';' (line 8, col 25)
+            VarDecl
+              Type
+                BOOLEAN 'boolean' (line 9, col 9)
+              IDENTIFIER 'done' (line 9, col 17)  [type: boolean, ref: variable done @ Calculator.main, line 9]
+              ASSIGN '=' (line 9, col 22)
+              BOOLEAN 'false' (line 9, col 24)  [type: boolean]
+              SEMICOLON ';' (line 9, col 29)
+            VarDecl
+              Type
+                STRING_TYPE 'String' (line 10, col 9)
+              IDENTIFIER 'label' (line 10, col 16)  [type: String, ref: variable label @ Calculator.main, line 10]
+              ASSIGN '=' (line 10, col 22)
+              AdditiveExpr  [type: String]
+                STRING '"sum: "' (line 10, col 24)  [type: String]
+                MATHOP '+' (line 10, col 32)
+                IDENTIFIER 'a' (line 10, col 34)  [type: int, ref: variable a @ Calculator.main, line 6]
+              SEMICOLON ';' (line 10, col 35)
+            VarDecl
+              Type
+                INT 'int' (line 11, col 9)
+                LSQU '[' (line 11, col 12)
+                RSQU ']' (line 11, col 13)
+              IDENTIFIER 'values' (line 11, col 15)  [type: int[], ref: variable values @ Calculator.main, line 11]
+              SEMICOLON ';' (line 11, col 21)
+            AssignStmt
+              ArrayAccess  [type: int]
+                IDENTIFIER 'values' (line 12, col 9)  [type: int[], ref: variable values @ Calculator.main, line 11]
+                LSQU '[' (line 12, col 15)
+                NUMBER '0' (line 12, col 16)  [type: int]
+                RSQU ']' (line 12, col 17)
+              ASSIGN '=' (line 12, col 19)
+              MethodCall  [type: int, ref: method add(int, int) @ Calculator, line 26]
+                IDENTIFIER 'add' (line 12, col 21)  [type: int, ref: method add(int, int) @ Calculator, line 26]
+                LPAR '(' (line 12, col 24)
+                ArgList
+                  IDENTIFIER 'a' (line 12, col 25)  [type: int, ref: variable a @ Calculator.main, line 6]
+                  COMMA ',' (line 12, col 26)
+                  NUMBER '3' (line 12, col 28)  [type: int]
+                RPAR ')' (line 12, col 29)
+              SEMICOLON ';' (line 12, col 30)
+            AssignStmt
+              IDENTIFIER 'b' (line 13, col 9)  [type: float, ref: variable b @ Calculator.main, line 7]
+              ASSIGN '=' (line 13, col 11)
+              AdditiveExpr  [type: float]
+                MethodCall  [type: float, ref: method scale(float) @ Calculator, line 30]
+                  IDENTIFIER 'scale' (line 13, col 13)  [type: float, ref: method scale(float) @ Calculator, line 30]
+                  LPAR '(' (line 13, col 18)
+                  ArgList
+                    IDENTIFIER 'b' (line 13, col 19)  [type: float, ref: variable b @ Calculator.main, line 7]
+                  RPAR ')' (line 13, col 20)
+                MATHOP '+' (line 13, col 22)
+                ArrayAccess  [type: int]
+                  IDENTIFIER 'values' (line 13, col 24)  [type: int[], ref: variable values @ Calculator.main, line 11]
+                  LSQU '[' (line 13, col 30)
+                  NUMBER '0' (line 13, col 31)  [type: int]
+                  RSQU ']' (line 13, col 32)
+              SEMICOLON ';' (line 13, col 33)
+            IfStmt
+              IF 'if' (line 14, col 9)
+              LPAR '(' (line 14, col 12)
+              RelationalExpr  [type: boolean]
+                IDENTIFIER 'done' (line 14, col 13)  [type: boolean, ref: variable done @ Calculator.main, line 9]
+                LOGOP '==' (line 14, col 18)
+                BOOLEAN 'false' (line 14, col 21)  [type: boolean]
+              RPAR ')' (line 14, col 26)
+              Block
+                LCUR '{' (line 14, col 28)
+                StmtList
+                  AssignStmt
+                    IDENTIFIER 'done' (line 15, col 13)  [type: boolean, ref: variable done @ Calculator.main, line 9]
+                    ASSIGN '=' (line 15, col 18)
+                    BOOLEAN 'true' (line 15, col 20)  [type: boolean]
+                    SEMICOLON ';' (line 15, col 24)
+                RCUR '}' (line 16, col 9)
+            ForStmt
+              FOR 'for' (line 17, col 9)
+              LPAR '(' (line 17, col 13)
+              ForInit
+                VarDecl
+                  Type
+                    INT 'int' (line 17, col 14)
+                  IDENTIFIER 'i' (line 17, col 18)  [type: int, ref: variable i @ Calculator.main.for#2, line 17]
+                  ASSIGN '=' (line 17, col 20)
+                  NUMBER '0' (line 17, col 22)  [type: int]
+              SEMICOLON ';' (line 17, col 23)
+              RelationalExpr  [type: boolean]
+                IDENTIFIER 'i' (line 17, col 25)  [type: int, ref: variable i @ Calculator.main.for#2, line 17]
+                LOGOP '<' (line 17, col 27)
+                NUMBER '3' (line 17, col 29)  [type: int]
+              SEMICOLON ';' (line 17, col 30)
+              ForUpdate
+                AssignStmt
+                  IDENTIFIER 'i' (line 17, col 32)  [type: int, ref: variable i @ Calculator.main.for#2, line 17]
+                  ASSIGN '=' (line 17, col 34)
+                  AdditiveExpr  [type: int]
+                    IDENTIFIER 'i' (line 17, col 36)  [type: int, ref: variable i @ Calculator.main.for#2, line 17]
+                    MATHOP '+' (line 17, col 38)
+                    NUMBER '1' (line 17, col 40)  [type: int]
+              RPAR ')' (line 17, col 41)
+              Block
+                LCUR '{' (line 17, col 43)
+                StmtList
+                  VarDecl
+                    Type
+                      INT 'int' (line 18, col 13)
+                    IDENTIFIER 'total' (line 18, col 17)  [type: int, ref: variable total @ Calculator.main.for#2.block#3, line 18]
+                    ASSIGN '=' (line 18, col 23)
+                    IDENTIFIER 'i' (line 18, col 25)  [type: int, ref: variable i @ Calculator.main.for#2, line 17]
+                    SEMICOLON ';' (line 18, col 26)
+                  AssignStmt
+                    IDENTIFIER 'total' (line 19, col 13)  [type: int, ref: variable total @ Calculator.main.for#2.block#3, line 18]
+                    ASSIGN '=' (line 19, col 19)
+                    AdditiveExpr  [type: int]
+                      IDENTIFIER 'total' (line 19, col 21)  [type: int, ref: variable total @ Calculator.main.for#2.block#3, line 18]
+                      MATHOP '+' (line 19, col 27)
+                      NUMBER '1' (line 19, col 29)  [type: int]
+                    SEMICOLON ';' (line 19, col 30)
+                RCUR '}' (line 20, col 9)
+            Block
+              LCUR '{' (line 21, col 9)
+              StmtList
+                VarDecl
+                  Type
+                    INT 'int' (line 21, col 11)
+                  IDENTIFIER 'i' (line 21, col 15)  [type: int, ref: variable i @ Calculator.main.block#4, line 21]
+                  ASSIGN '=' (line 21, col 17)
+                  NUMBER '9' (line 21, col 19)  [type: int]
+                  SEMICOLON ';' (line 21, col 20)
+              RCUR '}' (line 21, col 22)
+            VarDecl
+              Type
+                INT 'int' (line 22, col 9)
+              IDENTIFIER 'i' (line 22, col 13)  [type: int, ref: variable i @ Calculator.main, line 22]
+              ASSIGN '=' (line 22, col 15)
+              NUMBER '1' (line 22, col 17)  [type: int]
+              SEMICOLON ';' (line 22, col 18)
+            ExprStmt
+              MethodCall  [type: void, ref: method show(String) @ Helper, line 40]
+                IDENTIFIER 'Helper' (line 23, col 9)  [type: class, ref: class Helper @ global, line 39]
+                DOT '.' (line 23, col 15)
+                IDENTIFIER 'show' (line 23, col 16)  [type: void, ref: method show(String) @ Helper, line 40]
+                LPAR '(' (line 23, col 20)
+                ArgList
+                  IDENTIFIER 'label' (line 23, col 21)  [type: String, ref: variable label @ Calculator.main, line 10]
+                RPAR ')' (line 23, col 26)
+              SEMICOLON ';' (line 23, col 27)
+          RCUR '}' (line 24, col 5)
+      MethodDecl  [ref: method add(int, int) @ Calculator, line 26]
+        Modifiers
+          STATIC 'static' (line 26, col 5)
+        ReturnType
+          Type
+            INT 'int' (line 26, col 12)
+        MethodName
+          IDENTIFIER 'add' (line 26, col 16)  [type: int, ref: method add(int, int) @ Calculator, line 26]
+        LPAR '(' (line 26, col 19)
+        ParamList
+          Param
+            Type
+              INT 'int' (line 26, col 20)
+            IDENTIFIER 'x' (line 26, col 24)  [type: int, ref: parameter x @ Calculator.add, line 26]
+          COMMA ',' (line 26, col 25)
+          Param
+            Type
+              INT 'int' (line 26, col 27)
+            IDENTIFIER 'y' (line 26, col 31)  [type: int, ref: parameter y @ Calculator.add, line 26]
+        RPAR ')' (line 26, col 32)
+        Block
+          LCUR '{' (line 26, col 34)
+          StmtList
+            ReturnStmt
+              RETURN 'return' (line 27, col 9)
+              AdditiveExpr  [type: int]
+                IDENTIFIER 'x' (line 27, col 16)  [type: int, ref: parameter x @ Calculator.add, line 26]
+                MATHOP '+' (line 27, col 18)
+                IDENTIFIER 'y' (line 27, col 20)  [type: int, ref: parameter y @ Calculator.add, line 26]
+              SEMICOLON ';' (line 27, col 21)
+          RCUR '}' (line 28, col 5)
+      MethodDecl  [ref: method scale(float) @ Calculator, line 30]
+        Modifiers
+          STATIC 'static' (line 30, col 5)
+        ReturnType
+          Type
+            FLOAT 'float' (line 30, col 12)
+        MethodName
+          IDENTIFIER 'scale' (line 30, col 18)  [type: float, ref: method scale(float) @ Calculator, line 30]
+        LPAR '(' (line 30, col 23)
+        ParamList
+          Param
+            Type
+              FLOAT 'float' (line 30, col 24)
+            IDENTIFIER 'v' (line 30, col 30)  [type: float, ref: parameter v @ Calculator.scale, line 30]
+        RPAR ')' (line 30, col 31)
+        Block
+          LCUR '{' (line 30, col 33)
+          StmtList
+            IfStmt
+              IF 'if' (line 31, col 9)
+              LPAR '(' (line 31, col 12)
+              RelationalExpr  [type: boolean]
+                IDENTIFIER 'v' (line 31, col 13)  [type: float, ref: parameter v @ Calculator.scale, line 30]
+                LOGOP '>' (line 31, col 15)
+                NUMBER '10' (line 31, col 17)  [type: int]
+              RPAR ')' (line 31, col 19)
+              Block
+                LCUR '{' (line 31, col 21)
+                StmtList
+                  ReturnStmt
+                    RETURN 'return' (line 32, col 13)
+                    MultiplicativeExpr  [type: float]
+                      IDENTIFIER 'v' (line 32, col 20)  [type: float, ref: parameter v @ Calculator.scale, line 30]
+                      MATHOP '/' (line 32, col 22)
+                      NUMBER '2' (line 32, col 24)  [type: int]
+                    SEMICOLON ';' (line 32, col 25)
+                RCUR '}' (line 33, col 9)
+              ELSE 'else' (line 33, col 11)
+              Block
+                LCUR '{' (line 33, col 16)
+                StmtList
+                  ReturnStmt
+                    RETURN 'return' (line 34, col 13)
+                    IDENTIFIER 'v' (line 34, col 20)  [type: float, ref: parameter v @ Calculator.scale, line 30]
+                    SEMICOLON ';' (line 34, col 21)
+                RCUR '}' (line 35, col 9)
+          RCUR '}' (line 36, col 5)
+    RCUR '}' (line 37, col 1)
+  ClassDecl
+    CLASS 'class' (line 39, col 1)
+    IDENTIFIER 'Helper' (line 39, col 7)  [type: class, ref: class Helper @ global, line 39]
+    LCUR '{' (line 39, col 14)
+    MemberList
+      MethodDecl  [ref: method show(String) @ Helper, line 40]
+        Modifiers
+          STATIC 'static' (line 40, col 5)
+        ReturnType
+          VOID 'void' (line 40, col 12)
+        MethodName
+          IDENTIFIER 'show' (line 40, col 17)  [type: void, ref: method show(String) @ Helper, line 40]
+        LPAR '(' (line 40, col 21)
+        ParamList
+          Param
+            Type
+              STRING_TYPE 'String' (line 40, col 22)
+            IDENTIFIER 'text' (line 40, col 29)  [type: String, ref: parameter text @ Helper.show, line 40]
+        RPAR ')' (line 40, col 33)
+        Block
+          LCUR '{' (line 40, col 35)
+          StmtList
+            ReturnStmt
+              RETURN 'return' (line 41, col 9)
+              SEMICOLON ';' (line 41, col 15)
+          RCUR '}' (line 42, col 5)
+    RCUR '}' (line 43, col 1)

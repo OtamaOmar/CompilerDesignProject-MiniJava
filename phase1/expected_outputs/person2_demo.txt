@@ -1,0 +1,60 @@
+Lexeme: class, Token: CLASS
+Lexeme: Class, Token: IDENTIFIER
+Lexeme: {, Token: LCUR
+Lexeme: int, Token: INT
+Lexeme: age, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: 20, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: int, Token: INT
+Lexeme: studentName, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: age, Token: IDENTIFIER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: int, Token: INT
+Lexeme: total_marks, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: 10, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: int, Token: INT
+Lexeme: x1, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: 1, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: int, Token: INT
+Lexeme: _count, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: 0, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: boolean, Token: BOOLEAN
+Lexeme: active, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: true, Token: BOOLEAN
+Lexeme: ;, Token: SEMICOLON
+Lexeme: String, Token: STRING_TYPE
+Lexeme: name, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: "Ali", Token: STRING
+Lexeme: ;, Token: SEMICOLON
+Lexeme: age, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: age, Token: IDENTIFIER
+Lexeme: +, Token: MATHOP
+Lexeme: 1, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: int, Token: INT
+Error: Invalid identifier '1name' at line 10, column 9.
+Lexeme: =, Token: ASSIGN
+Lexeme: 5, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: }, Token: RCUR
+
+Symbol Table:
+Lexeme: Class, Token: IDENTIFIER, First line: 1, First column: 7
+Lexeme: age, Token: IDENTIFIER, First line: 2, First column: 9
+Lexeme: studentName, Token: IDENTIFIER, First line: 3, First column: 9
+Lexeme: total_marks, Token: IDENTIFIER, First line: 4, First column: 9
+Lexeme: x1, Token: IDENTIFIER, First line: 5, First column: 9
+Lexeme: _count, Token: IDENTIFIER, First line: 6, First column: 9
+Lexeme: active, Token: IDENTIFIER, First line: 7, First column: 13
+Lexeme: name, Token: IDENTIFIER, First line: 8, First column: 12

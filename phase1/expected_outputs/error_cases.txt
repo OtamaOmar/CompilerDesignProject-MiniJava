@@ -1,0 +1,40 @@
+Lexeme: class, Token: CLASS
+Lexeme: Errors, Token: IDENTIFIER
+Lexeme: {, Token: LCUR
+Lexeme: int, Token: INT
+Lexeme: x, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: 10, Token: NUMBER
+Error: Invalid character '@' at line 2, column 16.
+Lexeme: 5, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: int, Token: INT
+Error: Invalid identifier '1name' at line 3, column 9.
+Lexeme: =, Token: ASSIGN
+Lexeme: 7, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: float, Token: FLOAT
+Lexeme: wrong, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Error: Invalid number '1.2.3' at line 4, column 19.
+Lexeme: ;, Token: SEMICOLON
+Lexeme: String, Token: STRING_TYPE
+Lexeme: name, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Error: Unclosed string '"Ali' at line 5, column 19.
+Lexeme: int, Token: INT
+Lexeme: recovered, Token: IDENTIFIER
+Lexeme: =, Token: ASSIGN
+Lexeme: 42, Token: NUMBER
+Lexeme: ;, Token: SEMICOLON
+Lexeme: class, Token: CLASS
+Lexeme: Class, Token: IDENTIFIER
+Error: Unclosed comment '/* This block comment is deliberately unclosed.\n' at line 8, column 5.
+
+Symbol Table:
+Lexeme: Errors, Token: IDENTIFIER, First line: 1, First column: 7
+Lexeme: x, Token: IDENTIFIER, First line: 2, First column: 9
+Lexeme: wrong, Token: IDENTIFIER, First line: 4, First column: 11
+Lexeme: name, Token: IDENTIFIER, First line: 5, First column: 12
+Lexeme: recovered, Token: IDENTIFIER, First line: 6, First column: 9
+Lexeme: Class, Token: IDENTIFIER, First line: 7, First column: 11

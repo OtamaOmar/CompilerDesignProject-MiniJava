@@ -1,0 +1,221 @@
+Syntax Analysis Successful.
+
+Parse Tree:
+Program
+  ClassDecl
+    CLASS 'class' (line 1, col 1)
+    IDENTIFIER 'Student' (line 1, col 7)
+    LCUR '{' (line 1, col 15)
+    MemberList
+      FieldDecl
+        Modifiers
+        Type
+          INT 'int' (line 2, col 5)
+        IDENTIFIER 'count' (line 2, col 9)
+        ASSIGN '=' (line 2, col 15)
+        NUMBER '0' (line 2, col 17)
+        SEMICOLON ';' (line 2, col 18)
+      FieldDecl
+        Modifiers
+        Type
+          FLOAT 'float' (line 3, col 5)
+        IDENTIFIER 'rate' (line 3, col 11)
+        SEMICOLON ';' (line 3, col 15)
+      MethodDecl
+        Modifiers
+          PUBLIC 'public' (line 5, col 5)
+          STATIC 'static' (line 5, col 12)
+        ReturnType
+          VOID 'void' (line 5, col 19)
+        MethodName
+          MAIN 'main' (line 5, col 24)
+        LPAR '(' (line 5, col 28)
+        ParamList
+        RPAR ')' (line 5, col 29)
+        Block
+          LCUR '{' (line 5, col 31)
+          StmtList
+            VarDecl
+              Type
+                INT 'int' (line 6, col 9)
+              IDENTIFIER 'age' (line 6, col 13)
+              ASSIGN '=' (line 6, col 17)
+              NUMBER '20' (line 6, col 19)
+              SEMICOLON ';' (line 6, col 21)
+            VarDecl
+              Type
+                FLOAT 'float' (line 7, col 9)
+              IDENTIFIER 'grade' (line 7, col 15)
+              ASSIGN '=' (line 7, col 21)
+              NUMBER '85.5' (line 7, col 23)
+              SEMICOLON ';' (line 7, col 27)
+            VarDecl
+              Type
+                INT 'int' (line 8, col 9)
+                LSQU '[' (line 8, col 12)
+                RSQU ']' (line 8, col 13)
+              IDENTIFIER 'marks' (line 8, col 15)
+              SEMICOLON ';' (line 8, col 20)
+            AssignStmt
+              ArrayAccess
+                IDENTIFIER 'marks' (line 9, col 9)
+                LSQU '[' (line 9, col 14)
+                NUMBER '0' (line 9, col 15)
+                RSQU ']' (line 9, col 16)
+              ASSIGN '=' (line 9, col 18)
+              AdditiveExpr
+                NUMBER '10' (line 9, col 20)
+                MATHOP '+' (line 9, col 23)
+                MultiplicativeExpr
+                  NUMBER '2' (line 9, col 25)
+                  MATHOP '*' (line 9, col 27)
+                  NUMBER '3' (line 9, col 29)
+              SEMICOLON ';' (line 9, col 30)
+            IfStmt
+              IF 'if' (line 10, col 9)
+              LPAR '(' (line 10, col 12)
+              RelationalExpr
+                IDENTIFIER 'age' (line 10, col 13)
+                LOGOP '>=' (line 10, col 17)
+                NUMBER '18' (line 10, col 20)
+              RPAR ')' (line 10, col 22)
+              IfStmt
+                IF 'if' (line 11, col 13)
+                LPAR '(' (line 11, col 16)
+                RelationalExpr
+                  IDENTIFIER 'grade' (line 11, col 17)
+                  LOGOP '>' (line 11, col 23)
+                  NUMBER '50' (line 11, col 25)
+                RPAR ')' (line 11, col 27)
+                AssignStmt
+                  IDENTIFIER 'age' (line 11, col 29)
+                  ASSIGN '=' (line 11, col 33)
+                  AdditiveExpr
+                    IDENTIFIER 'age' (line 11, col 35)
+                    MATHOP '+' (line 11, col 39)
+                    NUMBER '1' (line 11, col 41)
+                  SEMICOLON ';' (line 11, col 42)
+                ELSE 'else' (line 12, col 13)
+                AssignStmt
+                  IDENTIFIER 'age' (line 12, col 18)
+                  ASSIGN '=' (line 12, col 22)
+                  AdditiveExpr
+                    IDENTIFIER 'age' (line 12, col 24)
+                    MATHOP '-' (line 12, col 28)
+                    NUMBER '1' (line 12, col 30)
+                  SEMICOLON ';' (line 12, col 31)
+            WhileStmt
+              WHILE 'while' (line 13, col 9)
+              LPAR '(' (line 13, col 15)
+              RelationalExpr
+                IDENTIFIER 'age' (line 13, col 16)
+                LOGOP '<' (line 13, col 20)
+                NUMBER '30' (line 13, col 22)
+              RPAR ')' (line 13, col 24)
+              Block
+                LCUR '{' (line 13, col 26)
+                StmtList
+                  AssignStmt
+                    IDENTIFIER 'age' (line 14, col 13)
+                    ASSIGN '=' (line 14, col 17)
+                    AdditiveExpr
+                      IDENTIFIER 'age' (line 14, col 19)
+                      MATHOP '+' (line 14, col 23)
+                      NUMBER '1' (line 14, col 25)
+                    SEMICOLON ';' (line 14, col 26)
+                RCUR '}' (line 15, col 9)
+            ForStmt
+              FOR 'for' (line 16, col 9)
+              LPAR '(' (line 16, col 13)
+              ForInit
+                VarDecl
+                  Type
+                    INT 'int' (line 16, col 14)
+                  IDENTIFIER 'i' (line 16, col 18)
+                  ASSIGN '=' (line 16, col 20)
+                  NUMBER '0' (line 16, col 22)
+              SEMICOLON ';' (line 16, col 23)
+              RelationalExpr
+                IDENTIFIER 'i' (line 16, col 25)
+                LOGOP '<' (line 16, col 27)
+                NUMBER '3' (line 16, col 29)
+              SEMICOLON ';' (line 16, col 30)
+              ForUpdate
+                AssignStmt
+                  IDENTIFIER 'i' (line 16, col 32)
+                  ASSIGN '=' (line 16, col 34)
+                  AdditiveExpr
+                    IDENTIFIER 'i' (line 16, col 36)
+                    MATHOP '+' (line 16, col 38)
+                    NUMBER '1' (line 16, col 40)
+              RPAR ')' (line 16, col 41)
+              Block
+                LCUR '{' (line 16, col 43)
+                StmtList
+                  AssignStmt
+                    IDENTIFIER 'grade' (line 17, col 13)
+                    ASSIGN '=' (line 17, col 19)
+                    MultiplicativeExpr
+                      ParenExpr
+                        LPAR '(' (line 17, col 21)
+                        AdditiveExpr
+                          IDENTIFIER 'grade' (line 17, col 22)
+                          MATHOP '+' (line 17, col 28)
+                          IDENTIFIER 'i' (line 17, col 30)
+                        RPAR ')' (line 17, col 31)
+                      MATHOP '/' (line 17, col 33)
+                      NUMBER '2' (line 17, col 35)
+                    SEMICOLON ';' (line 17, col 36)
+                RCUR '}' (line 18, col 9)
+            ExprStmt
+              MethodCall
+                IDENTIFIER 'print' (line 19, col 9)
+                LPAR '(' (line 19, col 14)
+                ArgList
+                  UnaryExpr
+                    MATHOP '-' (line 19, col 15)
+                    IDENTIFIER 'age' (line 19, col 16)
+                  COMMA ',' (line 19, col 19)
+                  STRING ''A'' (line 19, col 21)
+                RPAR ')' (line 19, col 24)
+              SEMICOLON ';' (line 19, col 25)
+            ExprStmt
+              MethodCall
+                IDENTIFIER 'Student' (line 20, col 9)
+                DOT '.' (line 20, col 16)
+                IDENTIFIER 'print' (line 20, col 17)
+                LPAR '(' (line 20, col 22)
+                ArgList
+                  NUMBER '1' (line 20, col 23)
+                  COMMA ',' (line 20, col 24)
+                  STRING ''B'' (line 20, col 26)
+                RPAR ')' (line 20, col 29)
+              SEMICOLON ';' (line 20, col 30)
+          RCUR '}' (line 21, col 5)
+      MethodDecl
+        Modifiers
+          STATIC 'static' (line 23, col 5)
+        ReturnType
+          VOID 'void' (line 23, col 12)
+        MethodName
+          IDENTIFIER 'print' (line 23, col 17)
+        LPAR '(' (line 23, col 22)
+        ParamList
+          Param
+            Type
+              INT 'int' (line 23, col 23)
+            IDENTIFIER 'value' (line 23, col 27)
+          COMMA ',' (line 23, col 32)
+          Param
+            Type
+              CHAR 'char' (line 23, col 34)
+            IDENTIFIER 'tag' (line 23, col 39)
+        RPAR ')' (line 23, col 42)
+        Block
+          LCUR '{' (line 23, col 44)
+          StmtList
+            ReturnStmt
+              RETURN 'return' (line 24, col 9)
+              SEMICOLON ';' (line 24, col 15)
+          RCUR '}' (line 25, col 5)
+    RCUR '}' (line 26, col 1)
